@@ -1,4 +1,4 @@
-# Wallet Management System
+# Digital Wallet System
 
 A secure RESTful wallet management system built with Spring Boot. It supports user registration and login, JWT authentication, role-based access, wallet creation, money deposits, wallet-to-wallet transfers, transaction history, idempotent operations, concurrency-safe transfers, and administrator reporting.
 
